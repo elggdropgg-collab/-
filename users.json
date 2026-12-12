@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": 1796935741313.269,
+      "username": "admin",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "name": "Администратор",
+      "points": 1000000,
+      "isAdmin": true,
+      "createdAt": "2026-12-10T20:49:01.314Z",
+      "lastLogin": null,
+      "failedAttempts": 0
+    },
+    {
+      "id": 1796935741319.6846,
+      "username": "vip",
+      "passwordHash": "1efeb108b9b1edb37aade998b070afff17c89460790d87615d54cc3caaf81eef",
+      "name": "VIP User",
+      "points": 500000,
+      "isAdmin": false,
+      "createdAt": "2026-12-10T20:49:01.319Z",
+      "lastLogin": null,
+      "failedAttempts": 0
+    },
+    {
+      "id": 1796935741319.339,
+      "username": "user1",
+      "passwordHash": "e6c3da5b206634d7f3f3586d747ffdb36b5c675757b380c6a5fe5c570c714349",
+      "name": "John Doe",
+      "points": 10000,
+      "isAdmin": false,
+      "createdAt": "2026-12-10T20:49:01.319Z",
+      "lastLogin": null,
+      "failedAttempts": 0
+    },
+    {
+      "id": 1796935741319.5889,
+      "username": "user2",
+      "passwordHash": "1ba3d16e9881959f8c9a9762854f72c6e6321cdd44358a10a4e939033117eab9",
+      "name": "Jane Smith",
+      "points": 75000,
+      "isAdmin": false,
+      "createdAt": "2026-12-10T20:49:01.319Z",
+      "lastLogin": null,
+      "failedAttempts": 0
+    },
+    {
+      "id": 1796935741319.618,
+      "username": "user3",
+      "passwordHash": "3acb59306ef6e660cf832d1d34c4fba3d88d616f0bb5c2a9e0f82d18ef6fc167",
+      "name": "Bob Johnson",
+      "points": 25000,
+      "isAdmin": false,
+      "createdAt": "2026-12-10T20:49:01.319Z",
+      "lastLogin": null,
+      "failedAttempts": 0
+    }
+  ],
+  "lastId": 4
+}
